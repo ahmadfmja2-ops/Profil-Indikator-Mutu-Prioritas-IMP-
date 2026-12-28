@@ -1,0 +1,6 @@
+{
+  "name": "Mutu CS RS — Matriks Grading 2027",
+  "description": "Aplikasi web gratis dan bisa diinstal (PWA offline) untuk penilaian Matriks Grading Prioritas Mutu Cleaning Service Rumah Sakit berbasis 8 kriteria PPI, Kesling, dan Akreditasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
